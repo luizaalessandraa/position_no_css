@@ -1,1 +1,123 @@
-/* Add styles here */
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Slab", sans-serif;
+    scroll-padding-top: 11.5rem;
+    scroll-behavior: smooth;
+}
+
+:root {
+ font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+}
+
+header{
+    background: oklch(52.5% 0.223 3.958);
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+}
+
+.header-container{
+    max-width: 128rem;
+    margin-inline: auto;
+    text-align: center;
+    padding-block: 2rem;
+    color: #FFF;
+h1{
+    margin-bottom: 1rem;
+}
+
+    ul{
+        list-style: none;
+        display: flex ;
+        gap: 6rem;
+        justify-content: center;
+    }
+
+    a{
+        color: #FFF;
+        text-decoration: none;
+    }
+
+    li:hover{
+        transform: scale(1.1);
+        font-weight: 780;
+        transition: .4s;
+    }
+}
+
+main{
+    background: oklch(97.1% 0.014 343.198);
+    min-height: calc(100svh - 10.8rem) ;
+}
+
+.main-container{
+    padding-block: 14.8rem  4rem;
+    max-width: 120rem;
+    margin: 0 auto;
+    text-align: center;
+
+    h2{
+        margin-bottom: 2rem;
+    }
+
+    p{
+        max-width: 68rem;
+        margin-inline: auto;
+        line-height: 2.5rem;
+    }
+
+    section{
+        margin-bottom: 4rem;
+
+        div{
+            width: 6rem;
+            height: 6rem;
+            background: oklch(80.9% 0.105 251.813) ;
+            margin-inline: auto;
+            margin-bottom: 1.5rem;
+        }
+
+        .blue {
+            background: oklch(42.4% 0.199 265.638);
+        }
+    }
+
+    mark {
+        background: oklch(82.3% 0.12 346.018);
+    }
+}
+
+#relative {
+    .blue{
+        position: relative;
+        bottom: 3rem;
+        left: 3rem;
+    }
+}
+
+#absolute{
+    .blue {
+        position: absolute;
+        bottom: 2rem;
+        left: 2rem;
+
+    }
+}
+
+.arrow  {
+    background: oklch(52.5% 0.223 3.958);
+    width: fit-content;
+    padding: 1rem ;
+    border-radius:10% ;
+    position: fixed;
+    bottom: 4rem;
+    right: 4rem;
+
+
+}
